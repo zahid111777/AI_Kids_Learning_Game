@@ -1,0 +1,39 @@
+# Dependencies
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment & secrets
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.secret
+secrets.json
+secrets.yaml
+secrets.yml
+*.db
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Node
+node_modules/
+.next/
+.env.local
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Private / internal docs — do not share
+code_explainer.md
+../AI_Kids_Learning_Game_Generator_Copilot_Prompt.md
